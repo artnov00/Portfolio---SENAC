@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Arthur Novais - Portfolio</title>
+    
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+<body>
+
+    <!-- 1. HOME -->
+    <section id="home" class="page-section active">
+        <div class="hero-content">
+            <h3>Portfólio</h3>
+            <h1>Arthur Novais</h1>
+            <h2>Estudante de Desenvolvimento Web</h2>
+            <div class="hero-cta">
+                <a href="#" class="btn-primary" onclick="document.querySelector('[data-target=\'projects\']').click()">Ver Meus Projetos</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. ABOUT -->
+    <section id="about" class="page-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Quem sou eu</span>
+                <h2 class="section-title">Sobre Mim</h2>
+            </div>
+            
+            <div class="about-wrapper">
+                <div class="profile-side">
+                    <div class="profile-avatar"><ion-icon name="person"></ion-icon></div>
+                    <div class="profile-name">Arthur Novais</div>
+                    <div class="profile-role">Desenvolvedor em Formação</div>
+                    <div class="profile-info-list">
+                        <div class="info-item"><span>Idade:</span><span>18 Anos</span></div>
+                        <div class="info-item"><span>Local:</span><span>São Paulo, BR</span></div>
+                        <div class="info-item"><span>Status:</span><span style="color: #00ff88;">Disponível</span></div>
+                    </div>
+                    <button class="btn-cv"><a href="documents/Portfólio.pdf" download="Portfolio.pdf" style="text-decoration: none; color: inherit;"><ion-icon name="download-outline"></ion-icon> Download CV </a></button>
+                </div>
+
+                <div class="bio-side">
+                    <div class="bio-text">
+                        <h3>Olá, eu sou o <span>Arthur</span></h3>
+                        <p>Sou um entusiasta da tecnologia e estudante do Ensino Médio Técnico em Informática. Desde que escrevi minha primeira linha de código, percebi que minha paixão é resolver problemas lógicos e transformá-los em interfaces funcionais.</p>
+                        <p>Apesar de estar no início da minha carreira, trato cada projeto de estudo como um produto real, focando em código limpo (Clean Code), escalabilidade, responsividade e uma boa experiência do usuário (UX).</p>
+                    </div>
+
+                    <div class="skills-section">
+                        <h4>Tech Stack</h4>
+                        <div class="skills-grid-visual">
+                            <div class="skill-box"><ion-icon name="logo-java"></ion-icon><span>Java</span></div>
+                            <div class="skill-box"><ion-icon name="logo-springboot"></ion-icon><span>SpringBoot</span></div>
+                            <div class="skill-box"><ion-icon name="logo-javascript"></ion-icon><span>JS</span></div>
+                            <div class="skill-box"><ion-icon name="logo-sass"></ion-icon><span>Sass</span></div>
+                            <div class="skill-box"><ion-icon name="logo-css3"></ion-icon><span>CSS</span></div>
+                            <div class="skill-box"><ion-icon name="logo-html5"></ion-icon><span>HTML</span></div>
+                            <div class="skill-box"><ion-icon name="logo-python"></ion-icon><span>Python</span></div>
+                            <div class="skill-box"><ion-icon name="server-outline"></ion-icon><span>SQLite</span></div>
+                            <div class="skill-box"><ion-icon name="git-branch-outline"></ion-icon><span>Git</span></div>
+                            <div class="skill-box"><ion-icon name="logo-github"></ion-icon><span>GitHub</span></div>
+                        </div>
+                    </div>
+                    
+                    <div class="stats-strip">
+                        <div class="stat-block"><h5>20+</h5><span>Repositórios</span></div>
+                        <div class="stat-block"><h5>300+</h5><span>Horas</span></div>
+                        <div class="stat-block"><h5>100%</h5><span>Foco</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. JOURNEY -->
+    <section id="experience" class="page-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Minha História</span>
+                <h2 class="section-title">Jornada Acadêmica</h2>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <span class="timeline-date">2024</span>
+                    <div class="timeline-content">
+                        <h3>Construção de Portfólio</h3>
+                        <h4>Projetos Pessoais</h4>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <span class="timeline-date">2023</span>
+                    <div class="timeline-content">
+                        <h3>Imersão Dev</h3>
+                        <h4>Cursos Online</h4>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <span class="timeline-date">2022</span>
+                    <div class="timeline-content">
+                        <h3>Início do Ensino Médio Técnico</h3>
+                        <h4>Técnico em Informática</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. PROJECTS -->
+    <section id="projects" class="page-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">O que eu criei</span>
+                <h2 class="section-title">Meus Estudos</h2>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card" onclick="window.open('https://github.com/artnov00/The-Loot-Box', '_blank')">
+                    <div class="project-img"><ion-icon name="logo-github"></ion-icon></div>
+                    <div class="project-info">
+                        <h3>Software de Loja de Games</h3>
+                        <p>CRUD completo usando Java e SQLite.</p>
+                        <div class="project-footer">
+                            <div class="tags"><span class="tag">Java | SQLite</span></div>
+                            <span class="view-btn">Ver</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card" onclick="window.open('https://github.com/artnov00/Spring-Maven-FIPEAPI', '_blank')">
+                    <div class="project-img"><ion-icon name="logo-github"></ion-icon></div>
+                    <div class="project-info">
+                        <h3>FIPEApi</h3>
+                        <p>Consumindo e manipulando dados da API FIPE para consulta de preços de veículos.</p>
+                        <div class="project-footer">
+                            <div class="tags"><span class="tag">Java | SpringBoot | Maven</span></div>
+                            <span class="view-btn">Ver</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card" onclick="window.open('https://github.com/artnov00/APIcep', '_blank')">
+                    <div class="project-img"><ion-icon name="logo-github"></ion-icon></div>
+                    <div class="project-info">
+                        <h3>APICep</h3>
+                        <p>Consumindo API de CEP para busca de endereços e retornando seus dados.</p>
+                        <div class="project-footer">
+                            <div class="tags"><span class="tag">Java</span></div>
+                            <span class="view-btn">Ver</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card" onclick="window.open('https://boostrap-forms.vercel.app/', '_blank')">
+                    <div class="project-img"><img src="imgs/Imagem do WhatsApp de 2025-11-23 à(s) 16.21.48_e624fc68.jpg" alt="Bootstrap Forms"></div>
+                    <div class="project-info">
+                        <h3>Bootstrap Forms</h3>
+                        <p>Layout responsivo moderno usando Bootstrap.</p>
+                        <div class="project-footer">
+                            <div class="tags"><span class="tag">JS | Bootstrap | CSS3 | HTML5</span></div>
+                            <span class="view-btn">Ver</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card" onclick="window.open('https://dev-barber-ten.vercel.app', '_blank')">
+                    <div class="project-img"><img src="imgs/Imagem do WhatsApp de 2025-11-23 à(s) 16.17.20_52e46763.jpg" alt="Dev-Barber"></div>
+                    <div class="project-info">
+                        <h3>Dev-Barber</h3>
+                        <p>Front-end completo usando Sass, modelo para barbearia.</p>
+                        <div class="project-footer">
+                            <div class="tags"><span class="tag">JS | Sass | CSS3 | HTML5</span></div>
+                            <span class="view-btn">Ver</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card" onclick="window.open('https://jogo-one-sooty.vercel.app/', '_blank')">
+                    <div class="project-img"><img src="imgs/Imagem do WhatsApp de 2025-11-23 à(s) 16.25.36_9af5e715.jpg" alt="Jogo Numero Secreto"></div>
+                    <div class="project-info">
+                        <h3>Jogo Número Secreto</h3>
+                        <p>Projeto para consolidar conceitos de JS.</p>
+                        <div class="project-footer">
+                            <div class="tags"><span class="tag">JS | CSS3 | HTML5</span></div>
+                            <span class="view-btn">Ver</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- EXIGÊNCIA SENAC (RETIRAR DEPOIS) -->
+            <div class="section-header">
+                <span class="section-subtitle" style="margin-top: 75px;">SENAC</span>
+                <h2 class="section-title">Áreas de Conhecimento</h2>
+                <a href="areas.html">
+                <div class="project-card">
+                    <div class="project-info">
+                        <h3>Visualizar Áreas de Conhecimento</h3>
+                        <p>Projetos realizados dentro das 5 áreas de conhecimento.</p>
+                        <div class="project-footer">
+                            <span class="view-btn">Ver</span>
+                        </div>
+                    </div>
+                </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. CONTACT (SIMPLIFICADO) -->
+    <section id="contact" class="page-section">
+        <div class="container">
+            <div class="section-header" style="text-align: center;">
+                <span class="section-subtitle">Fale Comigo</span>
+                <h2 class="section-title">Vamos Conversar?</h2>
+            </div>
+
+            <div class="contact-container">
+                <p class="contact-text">
+                    Estou sempre aberto a novas conexões e oportunidades. Se você tem uma pergunta, uma proposta ou apenas quer dar um "oi", sinta-se à vontade para me chamar.
+                </p>
+
+                <div class="contact-links">
+                    <a href="mailto:n.arthurnds@gmail.com" class="contact-link-card">
+                        <ion-icon name="mail-outline" class="contact-icon"></ion-icon>
+                        <span class="contact-label">Email</span>
+                        <span class="contact-value">n.arthurnds@gmail.com</span>
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/arthur-novais-dos-santos" class="contact-link-card" target="_blank" rel="noopener noreferrer">
+                        <ion-icon name="logo-linkedin" class="contact-icon"></ion-icon>
+                        <span class="contact-label">LinkedIn</span>
+                        <span class="contact-value">Conectar</span>
+                    </a>
+
+                    <a href="https://github.com/artnov00" class="contact-link-card" target="_blank" rel="noopener noreferrer">
+                        <ion-icon name="logo-github" class="contact-icon"></ion-icon>
+                        <span class="contact-label">GitHub</span>
+                        <span class="contact-value">Ver Projetos</span>
+                    </a>
+                </div>
+            </div>
+            
+            <footer class="contact-footer">
+                <p>&copy; 2025 Arthur Novais dos Santos.</p>
+            </footer>
+        </div>
+    </section>
+
+    <!-- NAV BAR -->
+    <div class="navigation" id="myNav">
+        <ul>
+            <div class="indicator"><span></span><span></span></div>
+            <li class="list active" data-target="home">
+                <a href="#home"><span class="icon"><ion-icon name="home-outline"></ion-icon></span><span class="text">Home</span></a>
+            </li> 
+            <li class="list" data-target="about">
+                <a href="#about"><span class="icon"><ion-icon name="person-outline"></ion-icon></span><span class="text">About</span></a>
+            </li> 
+            <li class="list" data-target="experience">
+                <a href="#experience"><span class="icon"><ion-icon name="school-outline"></ion-icon></span><span class="text">Journey</span></a>
+            </li> 
+            <li class="list" data-target="projects">
+                <a href="#projects"><span class="icon"><ion-icon name="code-slash-outline"></ion-icon></span><span class="text">Projects</span></a>
+            </li> 
+            <li class="list" data-target="contact">
+                <a href="#contact"><span class="icon"><ion-icon name="chatbubbles-outline"></ion-icon></span><span class="text">Contact</span></a>
+            </li> 
+        </ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
